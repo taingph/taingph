@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Tai Nguyen Phu, AI Engineer: RAG systems, AI agents and local-first tools">
+  <img src="assets/banner-light.svg" width="100%" alt="Tai Nguyen Phu, AI Engineer">
 </picture>
 
 <p align="center">
