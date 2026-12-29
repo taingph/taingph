@@ -3,7 +3,6 @@
   <img src="assets/banner-light.svg" width="100%" alt="Tai Nguyen Phu, AI Engineer: RAG systems, AI agents and local-first tools">
 </picture>
 
-<!-- TODO: replace the four YOUR_... placeholders below with your own links. -->
 <p align="center">
   <a href="https://tainguyenphu-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b7f78?style=for-the-badge" alt="Portfolio"></a>
   <a href="YOUR_CV_URL"><img src="https://img.shields.io/badge/CV-b86200?style=for-the-badge" alt="CV"></a>
@@ -21,7 +20,7 @@ My work also reaches into document understanding, speech and computer vision, al
 📍 Ho Chi Minh City, Vietnam<br>
 💼 Looking for an AI Engineer role
 
-## Experience
+## 💼 Experience
 
 <table>
   <tr>
@@ -49,7 +48,7 @@ My work also reaches into document understanding, speech and computer vision, al
   </tr>
 </table>
 
-## Research
+## 🔬 Research
 
 <table>
   <tr>
@@ -57,7 +56,7 @@ My work also reaches into document understanding, speech and computer vision, al
     <th align="left">Topic</th>
   </tr>
   <tr>
-    <td valign="top">🔬 <b>In progress</b><br><sub>Time series forecasting</sub></td>
+    <td valign="top"><b>In progress</b><br><sub>Time series forecasting</sub></td>
     <td valign="top"><b>Decomposing and Reducing the Compounding Error of Kolmogorov–Arnold Networks in Recursive Multi-step Forecasting of Multivariate Time Series:</b> An Empirical Study on Raw Water Quality Data from the Saigon River</td>
   </tr>
 </table>
@@ -118,10 +117,3 @@ My work also reaches into document understanding, speech and computer vision, al
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-
-## GitHub activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=taingph2502&theme=github_dark">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=taingph2502&theme=github" width="100%" alt="Contribution activity over the past year">
-</picture>
