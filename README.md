@@ -4,8 +4,8 @@
 </picture>
 
 <p align="center">
-  <a href="https://tainguyenphu-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b7f78?style=for-the-badge" alt="Portfolio"></a>
-  <a href="YOUR_CV_URL"><img src="https://img.shields.io/badge/CV-b86200?style=for-the-badge" alt="CV"></a>
+  <a href="https://taing-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b7f78?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://drive.google.com/file/d/1Mf9-_xvJGzq5KPb2b7MDxd4hQ7PYTZ4j/view?usp=drive_link"><img src="https://img.shields.io/badge/CV-b86200?style=for-the-badge" alt="CV"></a>
   <a href="https://www.linkedin.com/in/taingph/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:tainguyenphu2502@gmail.com"><img src="https://img.shields.io/badge/Email-33495f?style=for-the-badge" alt="Email"></a>
 </p>
