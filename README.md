@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://tainguyenphu-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b7f78?style=for-the-badge" alt="Portfolio"></a>
   <a href="YOUR_CV_URL"><img src="https://img.shields.io/badge/CV-b86200?style=for-the-badge" alt="CV"></a>
-  <a href="https://www.linkedin.com/in/taingph2502/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/taingph/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:tainguyenphu2502@gmail.com"><img src="https://img.shields.io/badge/Email-33495f?style=for-the-badge" alt="Email"></a>
 </p>
 
@@ -66,24 +66,24 @@ My work also reaches into document understanding, speech and computer vision, al
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📄 <a href="https://github.com/taingph2502/PDFCraft">PDFCraft</a></h3>
+      <h3>📄 <a href="https://github.com/taingph/PDFCraft">PDFCraft</a></h3>
       <p>A tool that lets AI agents translate English PDFs, scans included, into Vietnamese. It keeps the layout, equations and tables, and rejects drafts that drop an equation or citation.</p>
       <p><br><code>Python</code> <code>PyMuPDF</code> <code>RapidOCR</code> <code>ONNX&nbsp;Runtime</code> <code>NumPy</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🏠 <a href="https://github.com/taingph2502/Vietnam-GeoEstate-RAG">Vietnam GeoEstate RAG</a></h3>
+      <h3>🏠 <a href="https://github.com/taingph/Vietnam-GeoEstate-RAG">Vietnam GeoEstate RAG</a></h3>
       <p>Describe the home you want in Ho Chi Minh City in plain Vietnamese. It combines full-text, vector and graph search, then explains why each listing matched.</p>
       <p><br><code>Next.js</code> <code>TypeScript</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Neo4j</code> <code>Ollama</code> <code>Docker</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎙️ <a href="https://github.com/taingph2502/Lightweight-Voice-Agent">Lightweight Voice Agent</a></h3>
+      <h3>🎙️ <a href="https://github.com/taingph/Lightweight-Voice-Agent">Lightweight Voice Agent</a></h3>
       <p>A Vietnamese voice assistant that answers from your documents. Speech recognition, retrieval, LLM and speech synthesis all run locally on a 4 GB GPU.</p>
       <p><br><code>Qwen3</code> <code>Ollama</code> <code>BGE-M3</code> <code>VietNote&nbsp;ASR</code> <code>NghiTTS</code> <code>ONNX&nbsp;Runtime</code> <code>FastAPI</code> <code>Docker</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>💬 <a href="https://github.com/taingph2502/Manga-Scanlation-Workspace">Manga Scanlation Workspace</a></h3>
+      <h3>💬 <a href="https://github.com/taingph/Manga-Scanlation-Workspace">Manga Scanlation Workspace</a></h3>
       <p>A local workspace for translating Japanese manga into Vietnamese or English. AI drafts every step from OCR to typesetting, and a person approves the result.</p>
       <p><br><code>PaddleOCR-VL</code> <code>Qwen3</code> <code>Ollama</code> <code>PyTorch</code> <code>ONNX&nbsp;Runtime</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code></p>
     </td>
@@ -94,11 +94,11 @@ My work also reaches into document understanding, speech and computer vision, al
 
 | Project | What it does |
 | :-- | :-- |
-| ⚖️ [Vietnamese Legal RAG](https://github.com/taingph2502/Vietnamese-Legal-RAG-System) | Answers Vietnamese legal questions with a fine-tuned retriever, reranker and Gemma 4 · [demo](https://huggingface.co/spaces/YuITC/Vietnamese-Legal-Doc-Retrieval) |
-| 🧠 [Meta-Agentic RAG](https://github.com/taingph2502/Meta-Agentic-RAG) | Diagnoses weak answers to multi-hop questions, then retrieves again or rewrites |
-| 🩺 [Carotid Plaque Detection](https://github.com/taingph2502/carotid-artery-atherosclerosis-detection) | Combines ultrasound images with clinical data, using Grad-CAM to show what the model saw |
-| 📚 [Novel Verse AI](https://github.com/taingph2502/Novel-Verse-AI) | Translates Chinese web novels and lets you chat with the characters · [demo](https://novel-verse-ai.vercel.app) |
-| 🎓 [TutorDesk](https://github.com/taingph2502/TutorDesk) | Turns approved study material into lessons with citations |
+| ⚖️ [Vietnamese Legal RAG](https://github.com/taingph/Vietnamese-Legal-RAG-System) | Answers Vietnamese legal questions with a fine-tuned retriever, reranker and Gemma 4 · [demo](https://huggingface.co/spaces/YuITC/Vietnamese-Legal-Doc-Retrieval) |
+| 🧠 [Meta-Agentic RAG](https://github.com/taingph/Meta-Agentic-RAG) | Diagnoses weak answers to multi-hop questions, then retrieves again or rewrites |
+| 🩺 [Carotid Plaque Detection](https://github.com/taingph/carotid-artery-atherosclerosis-detection) | Combines ultrasound images with clinical data, using Grad-CAM to show what the model saw |
+| 📚 [Novel Verse AI](https://github.com/taingph/Novel-Verse-AI) | Translates Chinese web novels and lets you chat with the characters · [demo](https://novel-verse-ai.vercel.app) |
+| 🎓 [TutorDesk](https://github.com/taingph/TutorDesk) | Turns approved study material into lessons with citations |
 
 ## Tools I use
 
